@@ -1,0 +1,101 @@
+[
+  {
+    "id": "BN001",
+    "name": "Nguyễn Văn An",
+    "age": 58,
+    "gender": "male",
+    "stage": "Tăng huyết áp độ 1, rối loạn lipid máu",
+    "notes": "Đã được bác sĩ kê statin và thuốc hạ áp, khuyến nghị vận động nhẹ hằng ngày.",
+    "availableMinutes": 30,
+    "preferredTime": "sáng",
+    "intensity": "nhẹ",
+    "tags": ["HA 150/95 mmHg", "BMI 27.5", "Ít vận động"],
+    "metrics": {
+      "heightCm": 168,
+      "weightKg": 77,
+      "ap_hi": 150,
+      "ap_lo": 95,
+      "cholesterol": 2,
+      "gluc": 1
+    },
+    "payload": {
+      "age": 58,
+      "height": 168,
+      "weight": 77,
+      "ap_hi": 150,
+      "ap_lo": 95,
+      "cholesterol": 2,
+      "gluc": 1,
+      "gender": "male",
+      "smoke": false,
+      "alco": false,
+      "active": true
+    }
+  },
+  {
+    "id": "BN002",
+    "name": "Trần Thị Bình",
+    "age": 63,
+    "gender": "female",
+    "stage": "Đái tháo đường type 2, tiền sử nhồi máu cơ tim",
+    "notes": "Được yêu cầu giám sát chặt chẽ nhịp tim, chỉ tăng thời gian tập khi cảm thấy ổn định.",
+    "availableMinutes": 20,
+    "preferredTime": "chiều",
+    "intensity": "nhẹ",
+    "tags": ["Glucose cao", "Hậu NMCT", "Học cách thở nhịp nhàng"],
+    "metrics": {
+      "heightCm": 160,
+      "weightKg": 65,
+      "ap_hi": 145,
+      "ap_lo": 88,
+      "cholesterol": 3,
+      "gluc": 3
+    },
+    "payload": {
+      "age": 63,
+      "height": 160,
+      "weight": 65,
+      "ap_hi": 145,
+      "ap_lo": 88,
+      "cholesterol": 3,
+      "gluc": 3,
+      "gender": "female",
+      "smoke": false,
+      "alco": false,
+      "active": false
+    }
+  },
+  {
+    "id": "BN003",
+    "name": "Lê Minh Huy",
+    "age": 45,
+    "gender": "male",
+    "stage": "Béo phì độ I, tiền tăng huyết áp",
+    "notes": "Được khuyên giảm cân 5-7% trong 3 tháng để giảm gánh nặng tim mạch.",
+    "availableMinutes": 40,
+    "preferredTime": "tối",
+    "intensity": "vừa",
+    "tags": ["BMI 31.2", "Công việc căng thẳng", "Ngủ muộn"],
+    "metrics": {
+      "heightCm": 172,
+      "weightKg": 92,
+      "ap_hi": 138,
+      "ap_lo": 85,
+      "cholesterol": 1,
+      "gluc": 1
+    },
+    "payload": {
+      "age": 45,
+      "height": 172,
+      "weight": 92,
+      "ap_hi": 138,
+      "ap_lo": 85,
+      "cholesterol": 1,
+      "gluc": 1,
+      "gender": "male",
+      "smoke": true,
+      "alco": true,
+      "active": false
+    }
+  }
+]
